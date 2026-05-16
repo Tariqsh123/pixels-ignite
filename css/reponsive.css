@@ -1,0 +1,581 @@
+@media(max-width:1800px){
+  .menu.d-flex.gap-5.justify-content-center {
+        gap: 2rem !important;
+    }
+    .menu a {
+        font-size: 16px;
+    }
+ 
+}
+@media(max-width: 1600px){
+    .heading44px {
+        font-size: 41px;
+    }
+
+    .heading100px {
+        font-size: 85px;
+    }
+
+    .primeColor_btn {
+        font-size: 16px;
+    }
+
+    .heading32px {
+        font-size: 30px;
+    }
+
+    .heading70px {
+        font-size: 60px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+    }
+
+    .heading50px {
+        font-size: 45px;
+    }
+
+    .footer span, .footer p, .footer a {
+        font-size: 17px;
+    }
+    section.hero_banner.mainBanner {
+        height: 900px;
+    }
+    .home-serv {
+        left: -20px;
+        bottom: -398px;
+        width: 45%;
+    }
+    .portfolio-after {
+        right: 0px;
+        top: -126px;
+    }
+    .slide-before {
+        top: -30px;
+        left: -36px;
+        width: 72%;
+    }
+    .col-before {
+        right: -187px;
+        top: 148px;
+        width: 42%;
+    }
+    .footer-before {
+        top: -213px;
+        z-index: 1;
+        width: 22%;
+    }
+    .faq-before {
+        opacity: 0.3;
+        z-index: -9;
+    }
+    nav .primeColor_btn {
+        font-size: 16px;
+        padding: 9px 25px;
+    }
+}
+
+
+@media(max-width:1400px){
+    .heading44px {
+        font-size: 38px;
+    }
+
+    .heading100px {
+        font-size: 75px;
+    }
+
+    .primeColor_btn {
+        font-size: 15px;
+    }
+
+    .heading32px {
+        font-size: 28px;
+    }
+
+    .heading70px {
+        font-size: 50px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+    }
+
+    .heading50px {
+        font-size: 40px;
+    }
+
+    .footer span, .footer p, .footer a {
+        font-size: 16px;
+    }
+
+    header.sticky nav .primeColor_btn {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+
+    .portfolio-after {
+        right: 0px;
+        top: 80px;
+        width: 18%;
+    }
+
+    section.hero_banner.mainBanner {
+        height: 850px;
+    }
+
+    .menu.d-flex.gap-5.justify-content-center {
+        gap: 1.5rem !important;
+    }
+    .menu a {
+        font-size: 15px;
+    }
+    nav .primeColor_btn {
+        font-size: 15px;
+        padding: 9px 20px;
+    }
+    .footer-before {
+        top: -213px;
+        z-index: 1;
+        width: 25%;
+    }
+}
+
+@media(max-width:1366px){
+    nav .primeColor_btn {
+        font-size: 13px;
+        padding: 10px 16px;
+    }
+    
+}
+
+
+@media(max-width: 1280px) {
+
+
+   
+}
+
+
+
+
+@media screen and (max-width: 1199px) {
+   
+}
+
+@media screen and (max-width: 991px) {
+    section.testimonials {
+        overflow: hidden;
+    }
+    section.bestEvents .owl-nav {
+        right: 10px;
+        bottom: 10px;
+    }
+    section.bestEvents {
+        padding: 5% 5%;
+        position: relative;
+    }
+    /* .shaddow {
+        display: none;
+    } */
+    form.sandUs {
+        padding: 30px;
+        margin: 0px;
+    }
+    .heading100px {
+        font-size: 60px;
+    }
+    .slide-before {
+        width: 30%;
+    }
+    .responsive_menu ul li a {
+        font-size: 25px;
+    }
+    .responsive_menu ul.navigation {
+        width: 100%;
+    }
+    .col-before {
+        right: -13%;
+    }
+    
+}
+
+@media screen and (max-width: 767px) {
+    .heading44px {
+        font-size: 28px;
+    }
+    .shaddow {
+        display: none;
+    }
+    .heading100px {
+        font-size: 40px;
+        line-height: 50px;
+    }
+
+    section.hero_banner.mainBanner {
+        padding: 28% 0px;
+    }
+
+    .social_media {
+        display: none;
+    }
+
+    .get-in-touch {
+        display: none;
+    }
+
+    section.hero_banner.mainBanner .gap-3 {
+        gap: 0.5rem !important;
+    }
+
+    section.hero_banner.mainBanner .mt-5 {margin-top: 1rem !important;}
+
+    section.hero_banner.mainBanner {
+        height: 660px;
+    }
+
+    .heading32px {
+        font-size: 23px;
+    }
+
+    .heading70px {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .fancy_img:after {
+        right: 0px;
+        bottom: 0px;
+    }
+
+    .fancy_img:before {
+        left: 0;
+        top: 0;
+    }
+
+    header nav .gap-3 {
+        gap: 0.5rem !important;
+    }
+
+    header nav .row.align-items-center {
+        justify-content: space-between;
+    }
+    .bnr-btn {
+        column-gap: 7px;
+    }
+
+    section.peopleCulture {
+        height: 434px;
+    }
+
+    section.peopleCulture img.cultureImg {
+        display: none;
+    }
+
+    section.form_sec form.sandUs .heading50px {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    form.sandUs {
+        margin-right: 0px;
+        padding: 50px 10px;
+    }
+
+    section.form_sec .form_clm {
+        padding: 50px 15px;
+    }
+
+    .contact_info .info {
+        /* display: flex; */
+        column-gap: 20px;
+    }
+    section.inner-banner {
+        height: 400px !important;
+        padding: 10% 0 5%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .mb-3.text-center.trustpilot img {
+        width: 240px;
+    }
+    .row.benifit-box-main .col-lg-6:first-child .benifit-box {
+        margin-top: 0;
+    }
+
+    .row.benifit-box-main .col-lg-6:last-child .benifit-box {
+        margin-top: 10px;
+    }
+    section.inner-banner p {
+        font-size: 14px;
+        font-weight: 400;
+        margin-top: 10px;
+    }
+    .about-ceo {
+        padding: 0px 25px;
+    }
+    .about-ceo:before {
+        top: -9px;
+        left: 10px;
+        background-size: 30%;
+        background-repeat: no-repeat;
+    }
+    .about-ceo:after {
+        left: 361px;
+        bottom: auto;
+        top: 226px;
+        background-size: 30%;
+        background-repeat: no-repeat;
+    }
+
+    section.iceAnimation.home-serv1 .primeColor_btn {
+    display: table;
+    margin: auto;
+}
+
+    body {
+        font-size: 14px;
+    }
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+    h4 {
+        font-size: 18px;
+    }
+
+    h5 {
+        font-size: 14px;
+    }
+
+    h6 {
+        font-size: 14px;
+    }
+    p{
+        font-size: 15px;
+        text-align: center;
+    }
+    br{
+        display: none;
+    }
+    img.logo {
+        max-width: 128px !important;
+    }
+    .copyright {
+        text-align: center;
+    }
+    .footer ul.f_links {
+        column-count: 1;
+    }
+
+    .responsive_menu {
+        width: 100%;
+    }
+    ul#pills-tab li button {
+        width: 100%;
+        padding: 10px 0;
+        font-size: 15px;
+    }
+    ul#pills-tab li {
+        width: 100%;
+        margin: 5px 20px;
+    }
+    
+   
+    
+    .footer {
+        padding: 40px 0 20px;
+    }
+    .copyright .btn_set {
+        justify-content: center;
+    }
+    .btn_set a {
+        margin-bottom: 10px;
+        font-size: 14px !important;
+    }
+    .btn_set a:last-child{
+        margin-bottom: 0;
+    }
+    .btn_set {
+        display: inline-block;
+        column-gap: 15px;
+        align-items: center;
+    }
+    
+    .inner_page_banner {
+        padding: 50px 0 40px;
+    }
+    header nav {
+        padding: 15px 20px;
+    }
+    .home-serv, .portfolio-after, .slide-before, .col-before, .footer-before {
+        display: none;
+    }
+    /* .shaddow {
+        display: none;
+    } */
+    footer {
+        margin-top: 6%;
+    }
+
+    footer .logoVideo {
+        width: 35%;
+        margin: -105px auto 0%;
+    }
+
+    .logoIcons .social_media {
+        display: flex;
+        justify-content: center;
+    }
+    .footer span, .footer p, .footer a {
+        font-size: 15px;
+    }
+    header img.logo {
+        width: 60px;
+    }
+    .title_wrap.text-center.mb-5 {
+        margin-bottom: 1rem !important;
+    }
+
+    header nav .justify-content-end {
+        /* justify-content: space-between !important; */
+    }
+    div#counter {
+        display: table;
+        margin: auto;
+    }
+    section.locations {
+        height: 45vh;
+    }
+    section.all-locations .col-lg-12 {
+        display: table;
+    }
+
+    .loc-box {
+        width: 100%;
+    }
+    .accordion-body {
+        text-align: left;
+        font-size: 15px;
+    }
+    .subtitle {
+        font-size: 15px;
+        text-align: center;
+    }
+    section.faqs .subtitle {
+        text-align: left;
+    }
+    .testimonials-box p {
+        text-align: center;
+    }
+    img.five-star {
+        display: table;
+        margin: auto;
+    }
+    .testimonials-box .client {
+        justify-content: center;
+    }
+    .cta-btn {
+        justify-content: center;
+    }
+
+    .benifit-box img {
+        display: table;
+        margin: auto;
+    }
+
+    .benifit-box .heading20px {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    section.iceAnimation.service .col-lg-6.ps-lg-5 {
+        margin-top: 20px;
+    }
+    .contact_info p {
+        text-align: left;
+    }
+    form.sandUs .primeColor_btn {
+        display: table;
+        margin: auto;
+    }
+    .col-lg-6.ps-lg-5.about-ceo {
+        margin-top: 0px !important;
+    }
+    /* section.inner-banner.awards-banner {
+        height: 487px;
+        padding: 50% 0 5%;
+    } */
+    /* section.inner-banner.contact-us-banner {
+        height: 500px;
+        padding: 50% 0 5%;
+        background-position: center;
+    } */
+
+    .conact-form .offset-2 {
+        margin-left: 0;
+    }
+
+    section.contact-form .mt-5 {
+        margin-top: 10px !important;
+    }
+    .conact-form .primeColor_btn {
+        display: table;
+        margin: auto;
+    }
+    /* section.inner-banner.our-clients-banner {
+        height: 500px;
+        padding: 50% 0 5%;
+    } */
+    /* section.inner-banner.our-work-banner {
+        height: 500px;
+        padding: 50% 0 5%;
+        background-position: center;
+    } */
+    section.portfolio-main ul#myTab {
+        margin-bottom: 20px;
+    }
+
+    section.portfolio-main .nav-tabs .nav-link {
+        margin-bottom: 10px;
+    }
+}
+
+
+@media screen and (max-width: 575px) {
+
+}
+
+
+
+@media screen and (max-width: 480px) {
+    .heading100px {
+        font-size: 30px;
+        line-height: 50px;
+    }
+    .heading44px {
+        font-size: 20px;
+    }
+    .btns_wrap .banner_ser_btn {
+        padding: 7px 10px;
+        font-size: 13px;
+    }
+    section.hero_banner.mainBanner {
+        padding: 38% 0px;
+    }
+    
+}
+
+
+
+
